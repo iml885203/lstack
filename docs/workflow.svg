@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 369" width="360" height="369" role="img" aria-labelledby="title" xml:lang="en">
+  <title id="title">Delivery workflow</title>
+  <rect width="360" height="369" rx="14" fill="#f3f6fa"/>
+  <g fill="none" stroke="#52708d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M180 90v16m-4-4 4 4 4-4"/>
+    <path d="M180 153v16m-4-4 4 4 4-4"/>
+    <path d="M180 216v16m-4-4 4 4 4-4"/>
+    <path d="M180 304v16m-4-4 4 4 4-4"/>
+  </g>
+  <g fill="#fff" stroke="#bdcad8">
+    <rect x="16" y="48" width="328" height="42" rx="8"/>
+    <rect x="16" y="111" width="328" height="42" rx="8"/>
+    <rect x="16" y="174" width="328" height="42" rx="8"/>
+  </g>
+  <rect x="16" y="237" width="328" height="67" rx="8" fill="#fff3d6" stroke="#c3953d"/>
+  <rect x="16" y="325" width="328" height="32" rx="8" fill="#d9efeb" stroke="#7aaba3"/>
+  <g text-anchor="middle" font-family="system-ui, sans-serif" fill="#182f46">
+    <text x="180" y="31" font-size="19" font-weight="700">Delivery workflow</text>
+    <text x="180" y="75" font-size="16" font-weight="500">Choose the task and endpoint</text>
+    <text x="180" y="138" font-size="16" font-weight="500">Agree on acceptance criteria</text>
+    <text x="180" y="201" font-size="16" font-weight="500">Check and review the candidate</text>
+    <text x="180" y="264" font-size="16" font-weight="700">Confirm evidence and permission</text>
+    <text x="180" y="347" font-size="16" font-weight="700">Deliver and verify the result</text>
+    <text x="180" y="287" font-size="14" font-weight="500">Pause if either is missing</text>
+  </g>
+</svg>
