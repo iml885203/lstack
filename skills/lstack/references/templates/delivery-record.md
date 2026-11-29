@@ -1,6 +1,10 @@
 # Delivery record
 
 - User problem and expected outcome:
+- Original request, references and subsequent user decisions:
+- Research evidence and source revision or environment:
+- Visual plan link, current version, reviewed version and review disposition:
+- Item IDs, scope, dependencies, readiness and unresolved decisions:
 - Task playbook, requested endpoint and target:
 - Risk, reversibility and independent acceptance owner:
 - Candidate and base:

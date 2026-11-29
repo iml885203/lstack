@@ -7,6 +7,12 @@
 5. Before any integration or release, verify the exact candidate, all required criteria and applicable project checks, reviews and readiness gates. A failed required criterion blocks and an unverified one keeps the decision pending. Read authority from explicit instructions, agreed scope and standing project permissions. A PR request covers the PR endpoint. Merge and deployment require authority covering their respective effects. If a push or merge deploys automatically, check deployment authority and release gates before it. An authorized routine reversible fix may proceed end to end without another approval. Escalate materially unclear authority, explicit approval requirements, major product decisions or unresolved material disputes with revision, evidence, risk and decision needed.
 6. Record the decision and its authority source, target and candidate. Execute only the authorized endpoint. For deployment, verify the actual deployed artifact and replay the affected entry point. For integration, verify target state and required post-integration checks. Leave failed post-action checks open with the observed state and follow authorized recovery. Close when the endpoint is confirmed. Record ownership and the wake condition for continuing work and verify any automation before reporting it active.
 
+## Requirement readiness
+
+For new features follow [Survey, Refine and plan Review](tasks/feature-planning.md). Preserve the original request and subsequent user decisions alongside the delivery record. Link each item and criterion to the request it serves. Begin implementation when the reviewed item has a clear outcome, scope, dependencies, observable acceptance criteria and resolved behavior-affecting decisions. Record the plan version and review disposition. A plan approval establishes the agreed scope. Execute the requested endpoint under its existing authority.
+
+Keep project-specific conventions, commands, fixtures and deployment rules in the target project's harness and reference them from the item. Use the shared lstack lifecycle across projects. Reuse existing issues and plans and update them when scope changes.
+
 ## Project verification
 
 Read the target repository’s applicable root and area `AGENTS.md`, project rules, and documented verification commands before choosing checks. Follow its required checks on the integrated candidate where applicable. Read the commands’ exit status and retain their evidence. A delegated branch passing in isolation does not establish that the integrated result passes.
