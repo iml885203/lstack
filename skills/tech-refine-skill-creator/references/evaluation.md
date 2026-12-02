@@ -8,4 +8,6 @@ Cover at least: routine pattern with no consequential decision (stop without ove
 
 Judge context accuracy, team fit, terminology, decision relevance, depth, uncertainty, readability, safety, efficiency and maintainability. Validate standard package frontmatter, local links and portability separately. Trigger checks should include creation requests and negatives such as refining an item directly. Comparisons to a prior candidate or no-skill run can establish whether changes helped; do not claim superiority without such evidence.
 
+Synthetic runs miss problems that only a real user exposes, such as useful depth, slicing, language and artifact clutter. When a team member is available, observe at least one real session with the emitted package, read its transcript read-only, and record findings with their source. Freeze the installed package while a live trial uses it: queue changes as a reviewed patch and apply them after the trial ends.
+
 Synthetic observers can assess output properties; real meeting-time reduction, human readability, learning and organizational adoption remain unverified until actual team feedback. Ask users for item context, confusing output, missing/extra decisions, time spent and suggested corrections; revise the skill through Git review instead of accumulating universal rules from one incident.
