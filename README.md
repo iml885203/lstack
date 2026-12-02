@@ -35,6 +35,8 @@ Run `python3 examples/check_scenarios.py` with Git, Python 3 and a writable temp
 
 ## Reference
 
+Also available: **tech-refine-skill-creator** co-designs an independent team skill for technical refinement of already scoped items. See [installation, invocation and feedback](docs/tech-refine/usage.md). It does not require adopting lstack's delivery workflow.
+
 - [Core delivery rules](skills/lstack/references/core.md) · [Task playbooks](skills/lstack/references/tasks/index.md) · [Delivery endpoints](skills/lstack/references/delivery/index.md)
 - [Feature Readiness](skills/lstack/references/feature-readiness.md) · [Orca Items and delegation](skills/lstack/references/orca.md)
 - [Sources](docs/provenance.md)

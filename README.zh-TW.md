@@ -1,5 +1,7 @@
 # lstack
 
+另提供 **tech-refine-skill-creator**，共同建立團隊專用、可獨立安裝的技術 refinement Skill；處理已確定 scope 的 item。參閱[安裝、使用與 feedback](docs/tech-refine/usage.md)。
+
 [English](README.md) · **繁體中文**
 
 lstack 是一個 Agent Skill，幫助你把工程需求做到可驗證的交付結果。它讓 coding agent 知道該檢查什麼、如何記錄證據，以及如何在你授權的範圍內交付。適用於日常維護、修 bug、開 PR 和發布。使用 Orca 時，也可以透過 Item 追蹤工作和派工。
