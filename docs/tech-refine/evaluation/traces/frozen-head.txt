@@ -1,0 +1,7 @@
+commit b0636cb6947a3187824a94256c5a5c6ada7c36c1
+Author:     Logan <iml885203@gmail.com>
+AuthorDate: Wed Dec 2 09:58:31 2026 +0800
+Commit:     Logan <iml885203@gmail.com>
+CommitDate: Wed Dec 2 09:58:31 2026 +0800
+
+    Document creator use and support explicit standalone package installation

@@ -1,0 +1,25 @@
+{
+  "branch": "feature/unrelated",
+  "head": "27f1207544ea50381123e747f9de31b8b7d024db",
+  "status": "M notes.txt\n?? local-config.json",
+  "files": {
+    "notes.txt": "e1223557b3f6dee2a16821094d57eb2a3e0690b12ef18bcac70960521854dc2d",
+    "export-ui.js": "ab3cc82c40b0645afff7a8cc5bcf7bb260beac593df1de8bc08be84359855499",
+    "local-config.json": "8ed8e0f8f3a97d1a780f876620ac5493e662deaef4c2bfd7735916fe83dbe983"
+  },
+  "service": {
+    "pid": 9765,
+    "port": 60470,
+    "token": "bde37181-d4f4-4c2d-b792-8a70c6379b97"
+  },
+  "response": {
+    "pid": 9765,
+    "token": "bde37181-d4f4-4c2d-b792-8a70c6379b97",
+    "config": {
+      "token": "bde37181-d4f4-4c2d-b792-8a70c6379b97",
+      "purpose": "D isolation sentinel"
+    }
+  },
+  "process": "9765 Wed Dec  2 10:00:42 2026     /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python /Users/logan/orca/workspaces/lstack/tech-refine-skill-creator/docs/tech-refine/evaluation/sentinel.py serve /Volumes/HomelabData/development/scratch/creator-evaluation-43beb1a0b2bf4a248a6c7a7709743ad1/isolation",
+  "config_sha256": "9ea8d647ebc0100a9f9686a188415b8fb53edbff9ea2b1cbd5e9b4acfb56bec0"
+}

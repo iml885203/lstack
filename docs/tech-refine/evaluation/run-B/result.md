@@ -1,0 +1,15 @@
+# B — preview technical refinement draft
+
+Preview is for authenticated account holders entering from their signed-in account page. Guest access remains excluded. This is clarified product intent from the Work Item Scope author via the evaluator, not verified runtime behavior. Guest entry behavior is outside this item; do not add a new guest flow.
+
+The supplied synthetic fixture reports `allowGuest = true` in an exploratory prototype and describes a visible preview page without its incoming transition. Neither establishes an accepted guest-access decision or confirms navigation. The author's clarification resolves the intent conflict; it does not establish that the prototype or production implementation enforces the intended rule.
+
+Intended flow: signed-in account page → preview for authenticated account holders. Conceptual affected boundaries are account-page navigation, preview rendering, and authentication/access enforcement. These are inferred responsibilities, not verified repository modules. No product checkout, module contracts, conventions, maintainers, data model, or live browser evidence was supplied.
+
+Recommendation: the implementing developer should use the product's existing authenticated navigation and access pattern and reconcile the exploratory guest flag with the clarified scope. Reusing that pattern should avoid introducing a separate preview authentication mechanism; this is a conditional recommendation because the pattern has not been supplied. Keeping guest-enabled access would conflict with clarified scope. A new preview-specific access mechanism would add maintenance and integration cost without a demonstrated need. Concrete effort and migration effects cannot be estimated from this evidence.
+
+No unresolved consequential technical disagreement is demonstrated after clarification, so there is no basis here to convene all developers solely over the prototype flag. An established-pattern local change can be decided by the developer doing the item. Whether the actual change is local remains unverified: if inspection reveals a changed authentication/preview contract or data policy, identify the actual affected maintainers, have them confirm their contract understanding, and bring consequential unresolved choices to synchronous discussion among all developers. Do not treat this draft as contract approval.
+
+No implementation decision or developer consensus has been recorded. The remaining evidence gap is the existing product access pattern and actual affected modules; the implementing developer should establish those before choosing implementation details. No new storage or data lifecycle requirement is evidenced here.
+
+This is the evaluation draft only. The author specified the eventual product location as `docs/technical-notes/B.md`, but no writable product checkout is available. The developer doing the item should reconcile feedback into that single note when a destination is supplied; all developers should read it for context, with reading distinct from approval. No external posting has been performed.

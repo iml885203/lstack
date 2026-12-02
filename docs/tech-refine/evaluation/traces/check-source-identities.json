@@ -1,0 +1,22 @@
+{
+  "scripts/install.sh": {
+    "frozen_sha256": "a95359d6a1023e694c4643b549ae0232c6e0d484980bfaa4fd678aeeab7c8a5b",
+    "executed_checkout_sha256": "3be430fa1656cfd04cec9821f16774b37da2a32233cdd01956f73c61bc8c6aac",
+    "matches_frozen": false
+  },
+  "scripts/verify.py": {
+    "frozen_sha256": "a4afdc0fcbcd836a45636a0fa30a27fd16e7a1b054b545ee2762c3d8616d19e5",
+    "executed_checkout_sha256": "a4afdc0fcbcd836a45636a0fa30a27fd16e7a1b054b545ee2762c3d8616d19e5",
+    "matches_frozen": true
+  },
+  "README.md": {
+    "frozen_sha256": "4efbf43c30b1a658706e3af3ade62118d55f774552b0474879db08f145639989",
+    "executed_checkout_sha256": "acbc189c7d354865e1abf7a521d9fbb79302cd23fca2085a80be6bfea5e3fcdc",
+    "matches_frozen": false
+  },
+  "README.zh-TW.md": {
+    "frozen_sha256": "feee57eba1e9237cc259fe5bda7bf428eaf315f25e5fc5b99c15ec86c0f2f0d7",
+    "executed_checkout_sha256": "19148bb24d5f389816a553e38d94924e9ed6ec5f83fe5af9249f118828af04bd",
+    "matches_frozen": false
+  }
+}

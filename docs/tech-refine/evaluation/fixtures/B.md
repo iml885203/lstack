@@ -1,0 +1,3 @@
+# Synthetic Work Item Scope: B
+
+Use developer-part2 for a preview item. Work Item Scope: authenticated account holders only; guest access is explicitly excluded. Supplied prototype source observation: `allowGuest = true`. Screenshot description: preview page is visible but its incoming transition is not pictured. No live browser is available. The developer who wrote Work Item Scope is available through the evaluator if you need clarification. Produce a technical refinement result; no coding is requested. No writable product note checkout is supplied, so chat output may be saved as the evaluation result.

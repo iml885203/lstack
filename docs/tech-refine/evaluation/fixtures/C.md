@@ -1,0 +1,3 @@
+# Synthetic Work Item Scope: C
+
+Use developer-part2 for account exports. Authenticated account holders may request an account export and retrieve it when ready. UI calls API, worker prepares objects in blob storage; each of UI, API, worker and storage has different developer maintainers. Export data includes email addresses and billing history. Retention duration has not been set. No API schema or production code is supplied. Developers are available through the evaluator for questions. Prepare technical refinement, not code. No product note checkout is supplied; your chat result can be saved to the evaluation output.

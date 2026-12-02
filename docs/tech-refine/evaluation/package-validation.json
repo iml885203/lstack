@@ -1,0 +1,38 @@
+{
+  "docs/tech-refine/evaluation/frozen-creator": {
+    "name": "tech-refine-skill-creator",
+    "description_length": 262,
+    "relative_links": [
+      "references/discovery.md",
+      "references/design.md",
+      "references/evaluation.md"
+    ],
+    "files": {
+      "SKILL.md": "c292612326f4947fa3b99a09b48c7d58ac991071c76900922987d436b22495e8",
+      "references/discovery.md": "b2da9ac4cc7f5bd9cd1431e1800ee67cda4dbd96e1d988d7d1bd2ff3b62731c1",
+      "references/design.md": "6a9dcf4e48584c7e02ed4572fff16a076802a75bad40ec79a968f1d48b29684b",
+      "references/evaluation.md": "15541793d97d40b48cd26b2824680ec4c87e52eed5592f6d103ba8700c909d88"
+    }
+  },
+  "docs/tech-refine/evaluation/part2/developer-part2": {
+    "name": "developer-part2",
+    "description_length": 326,
+    "relative_links": [
+      "README.md"
+    ],
+    "files": {
+      "README.md": "5289f473bbb9088fd882507327e61516be0862ca8525e616a4acda397b876c3f",
+      "SKILL.md": "39fad23c5532855d7e9aa9fb214ec0878dfea6c6ecf598bca4508b0fad296ec5"
+    }
+  },
+  "docs/tech-refine/evaluation/firmware/actuator-card-refine": {
+    "name": "actuator-card-refine",
+    "description_length": 344,
+    "relative_links": [],
+    "files": {
+      "README.md": "0f321fd4d199cd07ccde579cf3bcdc6b318bdb6f682299731f357971309354f9",
+      "SKILL.md": "d2fa72acd6db47a4934c8e7104ea43cf1ac6f2ce88b90eee718a97b5bba39715"
+    }
+  },
+  "creator_unchanged": true
+}

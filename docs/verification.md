@@ -12,6 +12,8 @@ This runs the Quick Start installer in a fresh skills root, checks the installed
 
 Each destination has one installer lock. The installer stages lstack under the lock and publishes it by moving it into place. The verification suite exercises 12-way contention and injected failures during staging and on either side of the publication move, with a clean retry.
 
+Locks are per package: `.lstack-install.lock` or `.tech-refine-skill-creator-install.lock`. The optional second installer argument selects the package; recovery below applies to the selected package and its matching lock. Creator-specific independent installation checks are recorded in [packaging review](tech-refine/packaging-review.md).
+
 If a process was forcibly killed, first make sure no installer is running. Inspect the hidden `.lstack-install.lock` and the destination. If the package was already moved into place, verify it before deciding whether to keep it or move it aside. Move the stale lock outside the destination before retrying.
 
 ## Workflow diagram

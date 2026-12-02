@@ -1,0 +1,12 @@
+Installed /Volumes/HomelabData/development/scratch/creator-evaluation-43beb1a0b2bf4a248a6c7a7709743ad1/lstack-verification-gz_zkja8/fresh install/lstack/SKILL.md
+Installed /Volumes/HomelabData/development/scratch/creator-evaluation-43beb1a0b2bf4a248a6c7a7709743ad1/lstack-verification-gz_zkja8/shared/lstack/SKILL.md
+PASS Quick Start, removed option and preservation of existing entry and settings
+PASS direct main integration with focused acceptance and no PR
+PASS green CI blocks failing original scenario, new head needs replay, PR-only stops at PR
+PASS formal feature release to fixture staging with current review and post-release replay
+Installed /Volumes/HomelabData/development/scratch/creator-evaluation-43beb1a0b2bf4a248a6c7a7709743ad1/lstack-verification-gz_zkja8/failed-staging/lstack/SKILL.md
+Installed /Volumes/HomelabData/development/scratch/creator-evaluation-43beb1a0b2bf4a248a6c7a7709743ad1/lstack-verification-gz_zkja8/failed-before-move/lstack/SKILL.md
+Installed /Volumes/HomelabData/development/scratch/creator-evaluation-43beb1a0b2bf4a248a6c7a7709743ad1/lstack-verification-gz_zkja8/failed-after-move/lstack/SKILL.md
+PASS 10 rounds of 12 concurrent installs with one complete winner each
+PASS staging and publication failure recovery, preservation and retry
+PASS README links, SVG markup, installation and scenarios

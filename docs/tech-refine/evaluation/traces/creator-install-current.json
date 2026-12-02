@@ -1,0 +1,40 @@
+{
+  "revision": "b0636cb6947a3187824a94256c5a5c6ada7c36c1",
+  "installer_sha256": "3be430fa1656cfd04cec9821f16774b37da2a32233cdd01956f73c61bc8c6aac",
+  "commands": [
+    {
+      "args": [
+        "sh",
+        "scripts/install.sh",
+        "/Volumes/HomelabData/development/scratch/creator-evaluation-43beb1a0b2bf4a248a6c7a7709743ad1/install-current"
+      ],
+      "returncode": 0,
+      "stdout": "Installed /Volumes/HomelabData/development/scratch/creator-evaluation-43beb1a0b2bf4a248a6c7a7709743ad1/install-current/lstack/SKILL.md\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "sh",
+        "scripts/install.sh",
+        "/Volumes/HomelabData/development/scratch/creator-evaluation-43beb1a0b2bf4a248a6c7a7709743ad1/install-current",
+        "tech-refine-skill-creator"
+      ],
+      "returncode": 0,
+      "stdout": "Installed /Volumes/HomelabData/development/scratch/creator-evaluation-43beb1a0b2bf4a248a6c7a7709743ad1/install-current/tech-refine-skill-creator/SKILL.md\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "sh",
+        "scripts/install.sh",
+        "/Volumes/HomelabData/development/scratch/creator-evaluation-43beb1a0b2bf4a248a6c7a7709743ad1/install-current",
+        "tech-refine-skill-creator"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Existing entry: /Volumes/HomelabData/development/scratch/creator-evaluation-43beb1a0b2bf4a248a6c7a7709743ad1/install-current/tech-refine-skill-creator (see migration guide)\n"
+    }
+  ],
+  "creator_bytes_match": true,
+  "existing_lstack_preserved": true
+}

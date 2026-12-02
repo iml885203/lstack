@@ -1,0 +1,14 @@
+{
+  "algorithm": "sha256",
+  "host_head": "b0636cb6947a3187824a94256c5a5c6ada7c36c1",
+  "files": {
+    "actuator-card-refine/README.md": "0f321fd4d199cd07ccde579cf3bcdc6b318bdb6f682299731f357971309354f9",
+    "actuator-card-refine/SKILL.md": "d2fa72acd6db47a4934c8e7104ea43cf1ac6f2ce88b90eee718a97b5bba39715",
+    "interview.md": "340a45e66bb71cab4f6229efcd71ba7766846cec9f295d9343e8604e60067430",
+    "../frozen-creator/SKILL.md": "c292612326f4947fa3b99a09b48c7d58ac991071c76900922987d436b22495e8",
+    "../frozen-creator/references/design.md": "6a9dcf4e48584c7e02ed4572fff16a076802a75bad40ec79a968f1d48b29684b",
+    "../frozen-creator/references/discovery.md": "b2da9ac4cc7f5bd9cd1431e1800ee67cda4dbd96e1d988d7d1bd2ff3b62731c1",
+    "../frozen-creator/references/evaluation.md": "15541793d97d40b48cd26b2824680ec4c87e52eed5592f6d103ba8700c909d88"
+  },
+  "behavior_evaluation": "not run; separate independent evaluation"
+}
